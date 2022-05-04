@@ -146,4 +146,114 @@ Plugin also add some functions that help with automation
 ```Result Value``` Result of moving
 
 
+## Find Files
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/166694924-21380663-6f4b-4a4e-9d4c-87c48eeaa3b1.png)
+### Parameters
+```Path to Folder``` Path to folder for finding  
+  
+```Extension``` File extension to find
+### Output
+```Files``` Array of found files
 
+
+## Find Files Recursively
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/166695549-15c3f8dd-79ae-4e63-aa5f-7929655cda8c.png)
+### Parameters
+```Path to Folder``` Path to folder for finding  
+  
+```Extension``` File extension to find
+### Output
+```Files``` Array of found files
+
+
+## Iterate Files
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/166695673-8d53db7e-83af-4be4-b1eb-d454e44c6559.png)
+### Parameters
+```Path to Folder``` Path to folder to iterate through  
+  
+```Delegate``` Called for each file
+
+
+## Iterate Files Recursively
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/166696277-ac39a2af-b13b-4a58-902f-5e48af4fb0e6.png)
+### Parameters
+```Path to Folder``` Path to folder to iterate through  
+  
+```Delegate``` Called for each file
+
+
+## Iterate Folder
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/166696502-429c97ac-f039-4d67-928e-fd116628732b.png)
+### Parameters
+```Path to Folder``` Path to folder to iterate through  
+  
+```Delegate``` Called for each file or folder
+
+
+## Iterate Folder Recursively
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/166696735-717286f2-1ae9-49b7-8c66-d84892074034.png)
+### Parameters
+```Path to Folder``` Path to folder to iterate through  
+  
+```Delegate``` Called for each file or folder
+
+
+## Get Full Path
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/166696880-5d06592c-7703-4511-850d-df9fb8fa2bbe.png)
+### Parameters
+```Path``` Path to convert to full path
+### Output
+```Return Value``` Full path
+
+
+## Get Automation Toolchain Plugin Folder Full Path
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/166697247-644238af-5cb6-4fba-b376-a830106912f8.png)
+### Output
+```Return Value``` Full path to plugin folder
+
+
+## Get Project Name
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/166697509-76c78be9-0b81-44ba-b1fa-2616b94a9c6e.png)
+### Output
+```Return Value``` Get project name
+
+
+## Get Project Version
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/166697740-f71b69df-3486-4cfd-9f3d-0a336113d7d2.png)
+### Output
+```Return Value``` Get project version
+
+
+## Append Path
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/166698003-27924be5-ce28-4ea5-ae26-95a17c6a05e0.png)
+### Parameters
+```Path``` Current path  
+  
+```Next``` Append path by using OS path separator
+### Output
+```Return Value``` Result of appending
+
+
+## Get Path to Staged Builds Folder
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/166698647-9ec9cd6e-f7e8-472e-bc0f-75b2e256edb6.png)
+### Output
+```Return Value``` Get pathToStagedBuildsFolder setting from ```automation_toolchain_settings.json```
+
+
+## Get Is Relative Path to Staged Builds
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/166698934-9c9e0fbc-9ba8-4a5c-b957-5ed14fbc2bed.png)
+### Output
+```Return Value``` Get isRelativePathToStagedBuilds setting from ```automation_toolchain_settings.json```
