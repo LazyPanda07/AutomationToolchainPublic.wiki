@@ -1,0 +1,1 @@
+Plugin also add some functions that help with automation
