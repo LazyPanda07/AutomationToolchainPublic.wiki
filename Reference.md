@@ -40,7 +40,7 @@ Plugin also add some functions that help with automation
 
 ## Execute PowerShell Command
 ### Syntax
-![image](https://user-images.githubusercontent.com/40473939/166688623-2e991424-b0c0-4d7c-bae7-a9ff325cd144.png)
+![image](https://user-images.githubusercontent.com/40473939/166811958-a70983ac-96a8-4425-965b-7694ad438e30.png)
 ### Parameters
 ```Command``` PowerShell command  
   
@@ -179,7 +179,7 @@ Plugin also add some functions that help with automation
 
 ## Iterate Files Recursively
 ### Syntax
-![image](https://user-images.githubusercontent.com/40473939/166696277-ac39a2af-b13b-4a58-902f-5e48af4fb0e6.png)
+![image](https://user-images.githubusercontent.com/40473939/166812044-a67dc567-b8e2-41b8-a622-2f738ebc4684.png)
 ### Parameters
 ```Path to Folder``` Path to folder to iterate through  
   
