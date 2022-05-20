@@ -1,4 +1,4 @@
-Plugin also add some functions that help with automation
+Plugin also add some functions that help with automation and JSON parsing and building.  
 
 ## Execute Process
 ### Syntax
