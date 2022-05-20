@@ -146,6 +146,37 @@ Plugin also add some functions that help with automation
 ```Result Value``` Result of moving
 
 
+## Read File
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/169516851-5f6e372f-3bc2-4ddf-8500-418836564c9a.png)
+### Parameters
+```Path to File``` Path to file  
+  
+```Data``` File content(passed by reference)
+### Output
+```Result Value``` Result of reading file
+
+
+## Read File in Array
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/169517141-dc982139-1de0-462b-9603-0ed6f3c10377.png)
+```Path to File``` Path to file  
+  
+```Data``` File content(passed by reference)
+### Output
+```Result Value``` Result of reading file
+
+
+## Read Binary File in Array
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/169517587-5a2e7072-56ef-47c0-af9d-f1c89deba3ff.png)
+```Path to File``` Path to file  
+  
+```Data``` File content(passed by reference)
+### Output
+```Result Value``` Result of reading file
+
+
 ## Find Files
 ### Syntax
 ![image](https://user-images.githubusercontent.com/40473939/166694924-21380663-6f4b-4a4e-9d4c-87c48eeaa3b1.png)
