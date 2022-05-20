@@ -11,6 +11,8 @@ Welcome to the AutomationToolchainPublic wiki!
 Initialization method allows to initialize class  
 Execute method will be called in separate thread
 * Put your logic in Execute method
+* If you want to stop execution toolchain you can set ```Continue Toolchain``` to false  
+![image](https://user-images.githubusercontent.com/40473939/169577027-568b605b-8926-45ce-a656-920e82b0c2d1.png)
 * Create Data Asset from ToolchainDataAsset  
 ![image](https://user-images.githubusercontent.com/40473939/166661115-0c843d38-7cd9-4f06-86fb-dc8057a1f5de.png)  
 ![image](https://user-images.githubusercontent.com/40473939/166661199-53e04540-80cb-4802-b15c-7d26ffe9a083.png)
