@@ -87,8 +87,11 @@ Plugin also add some functions that help with automation
 ![image](https://user-images.githubusercontent.com/40473939/166689637-e0f587d9-15dc-433a-a2f3-b18e809e80de.png)
 ### Parameters
 ```Path to Folder``` Path to existing folder  
+
 ```File Name``` Name of file to create  
+
 ```Extension``` File extension without .  
+
 ```Data``` File content in UTF8
 ### Output
 ```Return Value``` Is file created successful 
@@ -99,12 +102,47 @@ Plugin also add some functions that help with automation
 ![image](https://user-images.githubusercontent.com/40473939/166690567-05cc465f-bac2-436b-beb0-7103bdbdcdcf.png)
 ### Parameters
 ```Path to Folder``` Path to existing folder  
+
 ```File Name``` Name of file to create  
+
 ```Extension``` File extension without .  
+
 ```Data``` File content in UTF8
 ### Output
 ```Return Value``` Is file created successful 
 
+
+## Read File
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/169516851-5f6e372f-3bc2-4ddf-8500-418836564c9a.png)
+### Parameters
+```Path to File``` Path to file  
+  
+```Data``` File content(passed by reference)
+### Output
+```Result Value``` Result of reading file
+
+
+## Read File in Array
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/169517141-dc982139-1de0-462b-9603-0ed6f3c10377.png)
+### Parameters
+```Path to File``` Path to file  
+  
+```Data``` File content(passed by reference)
+### Output
+```Result Value``` Result of reading file
+
+
+## Read Binary File in Array
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/169517587-5a2e7072-56ef-47c0-af9d-f1c89deba3ff.png)
+### Parameters
+```Path to File``` Path to file  
+  
+```Data``` File content(passed by reference)
+### Output
+```Result Value``` Result of reading file
 
 ## Delete File
 ### Syntax
@@ -144,37 +182,6 @@ Plugin also add some functions that help with automation
 ```Old Path``` Current file path
 ### Output
 ```Result Value``` Result of moving
-
-
-## Read File
-### Syntax
-![image](https://user-images.githubusercontent.com/40473939/169516851-5f6e372f-3bc2-4ddf-8500-418836564c9a.png)
-### Parameters
-```Path to File``` Path to file  
-  
-```Data``` File content(passed by reference)
-### Output
-```Result Value``` Result of reading file
-
-
-## Read File in Array
-### Syntax
-![image](https://user-images.githubusercontent.com/40473939/169517141-dc982139-1de0-462b-9603-0ed6f3c10377.png)
-```Path to File``` Path to file  
-  
-```Data``` File content(passed by reference)
-### Output
-```Result Value``` Result of reading file
-
-
-## Read Binary File in Array
-### Syntax
-![image](https://user-images.githubusercontent.com/40473939/169517587-5a2e7072-56ef-47c0-af9d-f1c89deba3ff.png)
-```Path to File``` Path to file  
-  
-```Data``` File content(passed by reference)
-### Output
-```Result Value``` Result of reading file
 
 
 ## Find Files
