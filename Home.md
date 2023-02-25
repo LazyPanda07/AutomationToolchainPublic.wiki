@@ -23,7 +23,7 @@ Execute method will be called in separate thread
 ![image](https://user-images.githubusercontent.com/40473939/166661593-6d5b6f31-a9ec-4537-8471-ec08493b3330.png)
 * Select your data asset  
 ![image](https://user-images.githubusercontent.com/40473939/166661653-e01bbefa-cf8b-46f9-84b1-cdfd2ffb892c.png)
-* Press Execute toolchain  
+* Press Execute toolchain(or use hotkey Ctrl + Shift + E)  
 ![image](https://user-images.githubusercontent.com/40473939/166661877-6575e29a-264e-4c68-9062-eef0ba63bddd.png)
 
 
