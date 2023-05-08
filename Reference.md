@@ -295,3 +295,31 @@ Plugin also add some functions that help with automation and JSON parsing and bu
 ![image](https://user-images.githubusercontent.com/40473939/166698934-9c9e0fbc-9ba8-4a5c-b957-5ed14fbc2bed.png)
 ### Output
 ```Return Value``` Get isRelativePathToStagedBuilds setting from ```automation_toolchain_settings.json```
+
+## Create Blueprint Asset
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/236912324-2f5a75a7-76f6-4ea4-b1da-4b1c66c02e95.png)
+### Parameters
+```Blueprint Name``` Blueprint class name\
+\
+```Parent Class``` Parent class of created Blueprint class\
+\
+```Asset Path``` Path to new Blueprint class, starts with ```/Game/```\
+\
+```Open Editor After Creation``` Open Editor for that Blueprint class after creation
+### Output
+```Return Value``` Was Blueprint class asset created
+
+## Create Blueprint Asset From Reference Path
+### Syntax
+![image](https://user-images.githubusercontent.com/40473939/236913237-cb9012ff-8242-4276-911f-9b0ae2945fcf.png)
+### Parameters
+```Blueprint Name``` Blueprint class name\
+\
+```Parent Class Path``` If parent is ```C++ class``` just copy reference from Editor, if parent is ```Blueprint class```, path to file in ```Asset Path``` form(```/Game/```)\
+\
+```Asset Path``` Path to new Blueprint class, starts with ```/Game/```\
+\
+```Open Editor After Creation``` Open Editor for that Blueprint class after creation
+### Output
+```Return Value``` Was Blueprint class asset created
